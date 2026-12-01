@@ -18,9 +18,13 @@ Hands-on cloud administration project deploying an Ubuntu web server inside a cu
 ## Key Commands
 bash
 sudo nginx -t && sudo systemctl reload nginx
+
 df -h /mnt/ebs-data
+
 aws s3 cp /mnt/ebs-data/backups/site-backup.tar.gz s3://eshant-project1-backups/project1/ --region ap-southeast-2
+
 aws s3 ls s3://eshant-project1-backups/project1/ --region ap-southeast-2
+
 ## Setup & Cleanup Notes
 - **Security Group:** Inbound rules allowed SSH (Port 22) for administration and HTTP (Port 80) for web traffic.
 - **Decommissioning:** AWS resources in `ap-southeast-2` were cleaned up after archiving the project to GitHub, so the public IP (`52.65.32.143`) is no longer active.
