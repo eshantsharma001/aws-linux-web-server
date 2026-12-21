@@ -1,5 +1,7 @@
 ﻿# Project 1: AWS Linux Web Server
 
+> **Status:** Lab completed and instance terminated to avoid AWS charges. Architecture, setup steps, and CloudWatch monitoring screenshot are documented below.
+
 Hands-on cloud administration project deploying an Ubuntu web server inside a custom AWS VPC (`eshant-project1-vpc`) in `ap-southeast-2`, serving a custom site via Nginx on Port 80, attaching a persistent EBS volume at `/mnt/ebs-data`, backing up to Amazon S3 (`eshant-project1-backups`) using IAM role `eshant-ec2-s3-backup-role`, and checking CloudWatch metrics for `eshant-project1-web` (`i-0183470489777ae26`, public IP `52.65.32.143`).
 
 ## Stack & Resources
